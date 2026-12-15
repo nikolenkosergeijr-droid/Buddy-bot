@@ -1,0 +1,2 @@
+# Buddy-bot
+AI assistant
